@@ -21,3 +21,7 @@ This repository contains four Python projects developed during my internship.
 
 ## Author
 Monishasri05
+
+## Internship Details
+Internship: Python Programming Internship
+Intern ID: CIS526
